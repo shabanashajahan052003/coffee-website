@@ -18,7 +18,7 @@ function Footer() {
       </p>
 
       <p className="text-xs text-[#cbb49e] mt-5">
-        © 2026 Tea & Coffee. Made with love.
+        © 2026 Tea & Coffee.
       </p>
 
     </footer>

@@ -22,7 +22,7 @@ function CoffeeMenu() {
 
       <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
 
-        {/* Espresso Card */}
+       
         <div className="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
 
           <img
@@ -48,7 +48,7 @@ function CoffeeMenu() {
           </div>
         </div>
 
-        {/* Cappuccino Card */}
+      
         <div className="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
 
           <img
@@ -74,7 +74,7 @@ function CoffeeMenu() {
           </div>
         </div>
 
-        {/* Cafe Latte Card */}
+       
         <div className="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
 
           <img

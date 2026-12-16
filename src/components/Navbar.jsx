@@ -29,17 +29,17 @@ function Navbar() {
 
       </div>
 
-     
-      <button
-  onClick={() => {
-    document.getElementById('contact').scrollIntoView({
-      behavior: 'smooth'
-    })
-  }}
-  className="bg-[#5c3825] text-white px-5 py-2 rounded-full hover:bg-[#80543a] transition duration-300"
->
-  Order Now
-</button>
+        
+        <button
+      onClick={() => {
+        document.getElementById('contact').scrollIntoView({
+          behavior: 'smooth'
+        })
+      }}
+      className="bg-[#5c3825] text-white px-5 py-2 rounded-full hover:bg-[#80543a] transition duration-300"
+    >
+      Order Now
+    </button>
 
     </nav>
   )

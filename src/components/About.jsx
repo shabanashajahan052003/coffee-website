@@ -5,7 +5,7 @@ function About() {
 
       <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
 
-        {/* Left Image */}
+      
         <div>
           <img
             src="/images/coffee-shop.jpg"
@@ -14,7 +14,7 @@ function About() {
           />
         </div>
 
-        {/* Right Content */}
+        
         <div>
 
           <p className="text-[#a47752] font-semibold mb-3">

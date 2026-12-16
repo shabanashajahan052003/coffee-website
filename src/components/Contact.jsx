@@ -3,7 +3,7 @@ function Contact() {
   return (
     <section id="contact" className="bg-[#f8f3eb] px-10 py-16">
 
-      {/* Heading */}
+    
       <div className="text-center mb-12">
 
         <p className="text-[#a47752] mb-3">
@@ -20,10 +20,10 @@ function Contact() {
 
       </div>
 
-      {/* Contact Content */}
+      
       <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
 
-        {/* Contact Information */}
+      
         <div className="space-y-8">
 
           <div>
@@ -64,7 +64,7 @@ function Contact() {
 
         </div>
 
-        {/* Contact Form */}
+   
         <div className="bg-white p-8 rounded-2xl shadow-md">
 
           <h3 className="text-2xl font-bold text-[#5c3825] mb-6">
