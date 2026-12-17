@@ -17,16 +17,16 @@ function Navbar() {
 
        
         <div className="hidden md:flex items-center gap-6 lg:gap-8 text-[#5c3825]">
-          <a href="#home" className="hover:text-[#cda88a]">
+          <a href="#home" className="hover:text-[#ab4e03]">
             Home
           </a>
-          <a href="#about" className="hover:text-[#a47752]">
+          <a href="#about" className="hover:text-[#ab4e03]">
             About
           </a>
-          <a href="#menu" className="hover:text-[#a47752]">
+          <a href="#menu" className="hover:text-[#ab4e03]">
             Menu
           </a>
-          <a href="#contact" className="hover:text-[#a47752]">
+          <a href="#contact" className="hover:text-[#ab4e03]">
             Contact
           </a>
         </div>

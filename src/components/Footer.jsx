@@ -13,8 +13,14 @@ function Footer() {
 
       <div className="w-16 h-[1px] bg-[#a47752] mx-auto mb-5"></div>
 
-      <p className="text-sm mb-2">
-        Kundara,Kollam | hello@teaandcoffee.com
+            <p className="text-sm mb-2">
+        Kundara, Kollam |{" "}
+        <a
+          href="mailto:hello@teaandcoffee.com"
+          className="hover:text-amber-400 transition-colors"
+        >
+          hello@teaandcoffee.com
+        </a>
       </p>
 
       <p className="text-xs text-[#cbb49e] mt-5">
