@@ -1,7 +1,7 @@
 
 function Footer() {
   return (
-    <footer className="bg-[#5c3825] text-[#ead8c3] px-6 py-10 text-center">
+    <footer className="bg-[#5c3825] text-[#ead8c3] px-5 sm:px-6 py-8 sm:py-10 text-center">
 
       <h2 className="text-2xl font-bold text-white mb-3">
         Tea & Coffee

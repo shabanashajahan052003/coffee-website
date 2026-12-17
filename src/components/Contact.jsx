@@ -1,16 +1,16 @@
 
 function Contact() {
   return (
-    <section id="contact" className="bg-[#f8f3eb] px-10 py-16">
+    <section id="contact" className="bg-[#f8f3eb] px-5 sm:px-8 lg:px-10 py-12 lg:py-16">
 
     
-      <div className="text-center mb-12">
+      <div className="text-center mb-8 lg:mb-12">
 
         <p className="text-[#a47752] mb-3">
           Get In Touch
         </p>
 
-        <h2 className="text-4xl font-bold text-[#5c3825]">
+        <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#5c3825]">
           Contact Us
         </h2>
 
@@ -21,10 +21,10 @@ function Contact() {
       </div>
 
       
-      <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
+      <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
 
       
-        <div className="space-y-8">
+        <div className="space-y-6 lg:space-y-8 text-center md:text-left">
 
           <div>
             <h3 className="text-xl font-bold text-[#5c3825] mb-2">
@@ -65,7 +65,7 @@ function Contact() {
         </div>
 
    
-        <div className="bg-white p-8 rounded-2xl shadow-md">
+        <div className="bg-white p-6 sm:p-8 rounded-2xl shadow-md">
 
           <h3 className="text-2xl font-bold text-[#5c3825] mb-6">
             Send Us a Message
@@ -93,7 +93,7 @@ function Contact() {
 
             <button
               type="submit"
-              className="bg-[#5c3825] text-white px-8 py-3 rounded-full hover:bg-[#80543a] transition duration-300"
+              className="w-full sm:w-auto bg-[#5c3825] text-white px-8 py-3 rounded-full hover:bg-[#80543a] transition duration-300"
             >
               Send Message
             </button>

@@ -1,9 +1,9 @@
 
 function Hero() {
   return (
-    <section id="home" className="bg-[#f8f3eb] px-10 py-16">
+    <section id="home" className="bg-[#f8f3eb] px-5 sm:px-8 lg:px-10 py-10 sm:py-12 lg:py-16">
 
-      <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-12">
+      <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8 lg:gap-12">
 
        
         <div className="w-full md:w-1/2 text-center md:text-left">
@@ -27,7 +27,7 @@ function Hero() {
                 behavior: 'smooth'
                 })
             }}
-            className="bg-[#5c3825] text-white px-8 py-3 rounded-full hover:bg-[#80543a] transition duration-300"
+            className="w-full sm:w-auto bg-[#5c3825] text-white px-8 py-3 rounded-full hover:bg-[#80543a] transition duration-300"
             >
             Explore Menu
             </button>
@@ -39,7 +39,7 @@ function Hero() {
           <img
             src="/images/hero.webp"
             alt="Fresh coffee with milk"
-            className="w-full h-[420px] object-cover rounded-2xl"
+            className="w-full h-[260px] sm:h-[340px] lg:h-[420px] object-cover rounded-2xl"
           />
         </div>
 
